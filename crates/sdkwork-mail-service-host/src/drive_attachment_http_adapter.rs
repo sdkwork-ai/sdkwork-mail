@@ -60,8 +60,24 @@ impl HttpMailDriveAttachmentPort {
         })
     }
 
+    /// The Drive app-api origin to dial for one request.
+    ///
+    /// `APP_SDK_INTEGRATION_SPEC.md` §5.2.2: a backend calling another SDKWork
+    /// surface resolves through the shared registry component, so a healthy
+    /// `sdkwork-drive` registry instance wins and the configured endpoint is the
+    /// degradation tier.
+    fn resolved_base_url(&self) -> String {
+        sdkwork_utils_rust::service_base_url::registry_base_url_or(
+            "sdkwork-drive",
+            &self.base_url,
+        )
+    }
+
     async fn validate_node_exists(&self, node_id: &str) -> Result<(), MailDriveAttachmentError> {
-        let url = format!("{}/app/v3/api/drive/nodes/{node_id}", self.base_url);
+        let url = format!(
+            "{}/app/v3/api/drive/nodes/{node_id}",
+            self.resolved_base_url()
+        );
         let mut request = self.client.get(url);
         if let Some(token) = &self.auth_token {
             request = request.header("Authorization", format!("Bearer {token}"));
