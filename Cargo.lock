@@ -2631,6 +2631,7 @@ dependencies = [
  "sdkwork-database-id",
  "sdkwork-iam-context-service",
  "sdkwork-iam-module-registry",
+ "sdkwork-utils-rust",
  "serde_json",
  "sha2 0.10.9",
  "sqlx",
@@ -2641,7 +2642,11 @@ dependencies = [
 name = "sdkwork-iam-context-service"
 version = "0.1.0"
 dependencies = [
+ "async-trait",
+ "chrono",
  "sdkwork-utils-rust",
+ "serde_json",
+ "thiserror 2.0.18",
 ]
 
 [[package]]
@@ -2673,6 +2678,9 @@ dependencies = [
  "quick-xml",
  "rand_core 0.6.4",
  "reqwest 0.13.5",
+ "ring",
+ "rsa",
+ "rustls",
  "sdkwork-database-config",
  "sdkwork-database-sqlx",
  "sdkwork-iam-bootstrap",
@@ -2686,9 +2694,11 @@ dependencies = [
  "sha1 0.10.6",
  "sha2 0.10.9",
  "sqlx",
+ "tokio",
  "tracing",
  "urlencoding",
  "uuid",
+ "webpki-roots 0.26.11",
 ]
 
 [[package]]
@@ -2736,6 +2746,7 @@ dependencies = [
  "axum",
  "base64 0.22.1",
  "hmac 0.12.1",
+ "sdkwork-utils-rust",
  "sdkwork-web-core",
  "sha2 0.10.9",
 ]
@@ -2873,6 +2884,7 @@ dependencies = [
  "sdkwork-web-axum",
  "sdkwork-web-contract",
  "sdkwork-web-core",
+ "sdkwork-web-store-sqlx",
  "serde",
  "serde_json",
  "sqlx",
@@ -2908,6 +2920,33 @@ dependencies = [
  "sha2 0.10.9",
  "tokio",
  "tracing",
+]
+
+[[package]]
+name = "sdkwork-web-store-sqlx"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "sdkwork-database-config",
+ "sdkwork-database-sqlx",
+ "sdkwork-web-core",
+ "sdkwork-webstore-database-host",
+ "serde",
+ "serde_json",
+ "sqlx",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "sdkwork-webstore-database-host"
+version = "0.1.0"
+dependencies = [
+ "dotenvy",
+ "sdkwork-database-config",
+ "sdkwork-database-lifecycle",
+ "sdkwork-database-spi",
+ "sdkwork-database-sqlx",
 ]
 
 [[package]]
@@ -3280,6 +3319,7 @@ dependencies = [
  "sqlx-postgres",
  "sqlx-sqlite",
  "syn",
+ "thiserror 2.0.18",
  "tokio",
  "url",
 ]
