@@ -6,7 +6,6 @@
   "types": "src/index.ts",
   "dependencies": {
     "@sdkwork/mail-pc-core": "workspace:*",
-    "react": "catalog:",
     "@sdkwork/mail-app-sdk": "workspace:*"
   },
   "exports": {
@@ -16,5 +15,8 @@
       "default": "./src/index.ts"
     },
     "./src/mail-app-styles.css": "./src/mail-app-styles.css"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }
