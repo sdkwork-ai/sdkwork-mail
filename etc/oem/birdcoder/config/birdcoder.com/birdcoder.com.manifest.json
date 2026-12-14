@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "9983fc9169fb74980f539748772452fcca03a36a98692380fbeae9caf93f7f61",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.cloud.demo.json",
+      "format": "flutter",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "8ae19984ebe16e951090a8a0b98bbe4b7291c9fe43e404b48bbbca3b2e5833a2",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.cloud.development.json",
+      "format": "flutter",
+      "profileId": "cloud.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "fb83de4a33c8e7c03e372a19568e79f7472ac0f8462299d819d21341e627b789",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.cloud.production.json",
+      "format": "flutter",
+      "profileId": "cloud.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "8fb0b9b2096de2ea854c7388fbe5b09b778f18827ea60c33b4b92b64ecc04b52",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.cloud.staging.json",
+      "format": "flutter",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "bd26f3d8acc0f42c681c8fb19137a6e35234d3813331ca59032c64451736fda1",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.cloud.test.json",
+      "format": "flutter",
+      "profileId": "cloud.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "7a08b3b9dc540a30cb742a864796c52af1e138e05f91085e7dcca6d9a22bfe75",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.standalone.demo.json",
+      "format": "flutter",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "b782adb0686cbd427f5a7b805cd4d1f3726b3915eee895d2e6271fefe4378d43",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.standalone.development.json",
+      "format": "flutter",
+      "profileId": "standalone.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "1a391408801c24a03f7e86c4d077e00dc9afbfcf41440402df6952d5d27dd042",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.standalone.production.json",
+      "format": "flutter",
+      "profileId": "standalone.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "a49b21a4fd8d994222f301d0109ce18167023f91697bb3c8342459200f39b465",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.standalone.staging.json",
+      "format": "flutter",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "61a9089bd89bb1594c42b7982e48d7dc18de33bbda865f0744c14f0312736dc7",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-flutter-mobile.standalone.test.json",
+      "format": "flutter",
+      "profileId": "standalone.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "bf3214980d18061f89eaccd4b52c50dcf4b6f8b83297d140c2d1395370b46631",
+      "surfaceId": "sdkwork-mail-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "9453907804bec39229414057ba25fb8bb233db82366014aa488ad525420af2f4",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "56752133220c88627a6e929ff786067a8db2a0b08e458f82f47dca3119c61085",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "81626125ebef02e958022cbc0531396cbacb2fa973871b0ff420eea9359ac4d0",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "834aaac42e83c9f488aae617839e843c8d4944055d9668d9752dd4b614763c06",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "d791b5b898b1cc9f6715930b5f97e61896a1335bb7dc5608436840bc9e5d62d7",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "60336b92c0fccd919f22e1267ef402aae055351a6ca9012eebcb89616884cd24",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "830a502b01307a767e114923246c9e4902141213f1718777d47107be82673665",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "6a5f42a4e1c14159c850b8a06513f64199d4dc330bc40dfdc2621effd83da770",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "6fb196c03152025fce4c5d5e56977f643fb65abc71f5e830781e14dc993fbdc6",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-h5.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "0f2f427b125cbd7af5c09a622254232a4808f84607ce78355e8d8ca0b935f166",
+      "surfaceId": "sdkwork-mail-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.cloud.demo.json",
+      "format": "mini-program",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "mini-program",
+      "sha256": "3ff777b4eb954b23e775fc630f2e8a3a62ab526302047eda4aecd691af13b528",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.cloud.development.json",
+      "format": "mini-program",
+      "profileId": "cloud.development",
+      "runtimeTarget": "mini-program",
+      "sha256": "4625a817e04fdca43785cff08dfb3cc631b27dfd42643811de1eb40871ced523",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.cloud.production.json",
+      "format": "mini-program",
+      "profileId": "cloud.production",
+      "runtimeTarget": "mini-program",
+      "sha256": "f81af6355f1f680ee339867fad6718eda09c3def25c50337e65e115da0966d85",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.cloud.staging.json",
+      "format": "mini-program",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "mini-program",
+      "sha256": "83f9cfdcb3abf4eed928e525def584b756b374d93bb0bf768bf9e71c5e8512dd",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.cloud.test.json",
+      "format": "mini-program",
+      "profileId": "cloud.test",
+      "runtimeTarget": "mini-program",
+      "sha256": "f7c1724dd8d106d85275b3b7f6fd1ab0c2ddeee12b68739da1f6ee33682ebc80",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.standalone.demo.json",
+      "format": "mini-program",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "mini-program",
+      "sha256": "08e6a575a3f36b5b9cb641a3ff69d0da973d3ce45c3725af1e0946c314051b99",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.standalone.development.json",
+      "format": "mini-program",
+      "profileId": "standalone.development",
+      "runtimeTarget": "mini-program",
+      "sha256": "a3f4c69d1bb1fb79bea36c6523440afd0f1cc7ddabed8d33c25738dc50200f72",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.standalone.production.json",
+      "format": "mini-program",
+      "profileId": "standalone.production",
+      "runtimeTarget": "mini-program",
+      "sha256": "24a3aef2e44e3744eb3efcb14a55e9973dc834b53a146b6bea4894c4b42058dd",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.standalone.staging.json",
+      "format": "mini-program",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "mini-program",
+      "sha256": "9babb20b75332e98c6ba61901d3e4866321f6de15b6ed1b82486fdb5bfed8ff2",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-mini-program.standalone.test.json",
+      "format": "mini-program",
+      "profileId": "standalone.test",
+      "runtimeTarget": "mini-program",
+      "sha256": "5aef5f52f8581396e4fa934f57617ac65fca49c028765f684ac97f2651fce438",
+      "surfaceId": "sdkwork-mail-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "7e69987882094dd56aebfd7c9473987662717483e7e8208a430f6ac1e4896a0e",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "966d24823f157fd040bb71f621f7a05cc992177a8b5ee39e25670004db48f56a",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "8ac47f4685141f349aae9ff86a4a79f63fdd306ccd242ad845583623c8db1abc",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "7c74c1766f3cb0d7b3a3340d0e1a90395d39f131c89347d2081b71a5820a4d9d",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "44c32dc1a1cd8179538a4a2ae8e2335efa9530864d4dcdc63455f885181bc338",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "5bd31155ff3cdd471b69534be4cbdf59670fba6f5ef49e37aa2ff982b2d28270",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "c314684ce71fcf9ea20b7018705f11d26d9596626ddf449b8b007ad2432b8343",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "3d9762e5adfe1c6efe09aa8ca46b087488ee4b4001ea4fb54b0e856159bd08fe",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "190a9294772822ca80d495703095bebdb115279cb2be9966b084e78a0d6b8424",
+      "surfaceId": "sdkwork-mail-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mail-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "59bd56c1ca178a7ce51f9a0bd253ca77f966e3a371eaa4b4c88477f105018e32",
+      "surfaceId": "sdkwork-mail-pc"
+    }
+  ]
+}
