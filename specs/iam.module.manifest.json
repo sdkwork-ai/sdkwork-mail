@@ -15,7 +15,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_accounts"
       },
       {
         "code": "mail.folders.read",
@@ -24,7 +25,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_folders"
       },
       {
         "code": "mail.threads.read",
@@ -33,7 +35,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_threads"
       },
       {
         "code": "mail.messages.read",
@@ -42,7 +45,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_messages"
       },
       {
         "code": "mail.messages.write",
@@ -51,7 +55,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_messages"
       },
       {
         "code": "mail.verification.write",
@@ -60,7 +65,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_verification"
       },
       {
         "code": "mail.transactional.write",
@@ -69,7 +75,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_transactional"
       },
       {
         "code": "mail.provider_accounts.read",
@@ -78,7 +85,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_provider_accounts"
       },
       {
         "code": "mail.provider_accounts.write",
@@ -87,7 +95,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_provider_accounts"
       },
       {
         "code": "mail.templates.read",
@@ -96,7 +105,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_templates"
       },
       {
         "code": "mail.templates.write",
@@ -105,7 +115,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "mail.mail_templates"
       }
     ],
     "openapiAuthorities": [
@@ -116,6 +127,80 @@
       {
         "authorityId": "sdkwork-mail-backend-api",
         "surface": "backend-api"
+      }
+    ],
+    "groups": [
+      {
+        "code": "mail.mail_accounts",
+        "name": "Accounts",
+        "description": "Permission bundle owned by mail for accounts",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "mail.mail_folders",
+        "name": "Folders",
+        "description": "Permission bundle owned by mail for folders",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "mail.mail_messages",
+        "name": "Messages",
+        "description": "Permission bundle owned by mail for messages",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "mail.mail_provider_accounts",
+        "name": "Provider Accounts",
+        "description": "Permission bundle owned by mail for provider_accounts",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "mail.mail_templates",
+        "name": "Templates",
+        "description": "Permission bundle owned by mail for templates",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "mail.mail_threads",
+        "name": "Threads",
+        "description": "Permission bundle owned by mail for threads",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "mail.mail_transactional",
+        "name": "Transactional",
+        "description": "Permission bundle owned by mail for transactional",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "mail.mail_verification",
+        "name": "Verification",
+        "description": "Permission bundle owned by mail for verification",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
       }
     ]
   },
