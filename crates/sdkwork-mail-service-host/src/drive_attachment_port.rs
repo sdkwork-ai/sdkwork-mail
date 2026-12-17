@@ -23,7 +23,7 @@
 //! | Need | Drive API |
 //! | --- | --- |
 //! | node by tenant + id, active | `DriveUploaderStore::find_active_node` (`SqlUploaderStore`) |
-//! | its space by tenant + id, active | `DriveUploaderStore::find_active_space` (`SqlUploaderStore`) |
+//! | its space by tenant + id, active | `DriveUploaderStore::find_space` + `lifecycle_status == "active"` (`SqlUploaderStore`) |
 //! | effective node role | `SqlDrivePermissionService::resolve_effective_node_access` + `allows_role` |
 //!
 //! The subject is the **message owner** (`owner_user_id`), which is the identity
@@ -231,10 +231,10 @@ impl InProcessMailDriveAttachmentPort {
         node_id: &str,
     ) -> Result<(), MailDriveAttachmentError> {
         let space = SqlUploaderStore::new(self.pool.clone())
-            .find_active_space(tenant_id, &node.space_id)
+            .find_space(tenant_id, &node.space_id)
             .await
             .map_err(|error| drive_lookup_unavailable(node_id, &error))?;
-        if space.is_none() {
+        if !space.is_some_and(|space| space.lifecycle_status == "active") {
             return Err(drive_node_not_found(node_id));
         }
         Ok(())
@@ -407,7 +407,11 @@ mod tests {
             .next()
             .expect("the module has a production section");
         assert!(production.contains("find_active_node("), "{production}");
-        assert!(production.contains("find_active_space("), "{production}");
+        assert!(production.contains("find_space("), "{production}");
+        assert!(
+            production.contains("lifecycle_status == \"active\""),
+            "{production}"
+        );
         assert!(
             production.contains("resolve_effective_node_access("),
             "{production}"
