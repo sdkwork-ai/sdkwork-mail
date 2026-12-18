@@ -154,5 +154,8 @@ catalog:
 allowBuilds:
   esbuild: true
 overrides:
+  "@sdkwork/sdk-common": workspace:*
   react: 19.3.1
   react-dom: 19.3.1
+autoInstallPeers: false
+strictPeerDependencies: false
