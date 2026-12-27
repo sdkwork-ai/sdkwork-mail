@@ -499,3 +499,12 @@ ALTER TABLE mail_marketing_consent ALTER COLUMN organization_id SET DEFAULT 0;
 ALTER TABLE mail_marketing_consent ALTER COLUMN organization_id SET NOT NULL;
 
 COMMIT;
+
+-- Reference/FK and tenant-scope supporting indexes (DATABASE_SPEC.md section 10.1,
+-- DB180; baseline parity with 0002_mail_reference_indexes).
+CREATE INDEX IF NOT EXISTS idx_mail_message_recipient_tenant_scope
+    ON mail_message_recipient (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_mail_label_tenant_scope
+    ON mail_label (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_mail_provider_credential_tenant_scope
+    ON mail_provider_credential (tenant_id, id);
