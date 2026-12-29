@@ -4,7 +4,7 @@
   "oem": {
     "key": "aidaxuesheng",
     "domain": "aidaxuesheng.com",
-    "bindingSha256": "4651391e2d254c024d7505098f5f0cd287a37a7e3160c7024edbfffcecf564e2",
+    "bindingSha256": "b94f542716d37f86141a5b9a2f975bf050388432cb3a0cf584fd28f1e2e4d99c",
     "bindingPath": "etc/oem/aidaxuesheng/oem.json"
   },
   "files": [
@@ -13,7 +13,7 @@
       "format": "flutter",
       "profileId": "cloud.demo",
       "runtimeTarget": "flutter-android",
-      "sha256": "a71a3c4896a5cbc925fc1f77018b2ba2a19a19c5472944e00a58e12d0044cd7c",
+      "sha256": "057679d8e7d49fa2bc9c135883f2e51112dbe036818b91594e72353ae8c5e310",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -21,7 +21,7 @@
       "format": "flutter",
       "profileId": "cloud.development",
       "runtimeTarget": "flutter-android",
-      "sha256": "0d7530062987252104acd13f89a48bde9104d80390c9cecb87d21ebdc89fa91c",
+      "sha256": "7257e70838db3e0e5d767b15ceb55b5b2ac8208eb9f69bc58a177a663b855b78",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -29,7 +29,7 @@
       "format": "flutter",
       "profileId": "cloud.production",
       "runtimeTarget": "flutter-android",
-      "sha256": "9b6293135ed70c7de262e94f882cac742c218c226ab1af975219ecdecb069631",
+      "sha256": "8d53b3c9231c2788f96251819a703e55aaa2e621c9338cf479a55744b439b293",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -37,7 +37,7 @@
       "format": "flutter",
       "profileId": "cloud.staging",
       "runtimeTarget": "flutter-android",
-      "sha256": "c657a2ebe84516e234869caa476fe87c20b66ffde72b8879d8c6660c562b1046",
+      "sha256": "995b4f72a913f5a05a3dd3e1901202ed45a0368da618429abdceaafca89b407d",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -45,7 +45,7 @@
       "format": "flutter",
       "profileId": "cloud.test",
       "runtimeTarget": "flutter-android",
-      "sha256": "235c0072668d035e5ae2543df887dbfef47ff2f07b453f407c6d10fd735508cc",
+      "sha256": "06c2a09233e3dbb8e6f18f579ac8f8f868276ae422512871162d775bfb294347",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -53,7 +53,7 @@
       "format": "flutter",
       "profileId": "standalone.demo",
       "runtimeTarget": "flutter-android",
-      "sha256": "0e0d1bb9e704195af45ac5b8fd8487f3dd7d5e82efa8d6129940871a265829e8",
+      "sha256": "18d47e46844f8261efe66358e435c4449026dbcdd72cc88d43af196939d98d8b",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -61,7 +61,7 @@
       "format": "flutter",
       "profileId": "standalone.development",
       "runtimeTarget": "flutter-android",
-      "sha256": "53de29541efddd58b87c2dfc3681c23908a9cdabf0112dc658dce0f7cafb962f",
+      "sha256": "88f79300b934b35112836cd1234161124ca583ab8882e2e9ffe10f11a4d13465",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -69,7 +69,7 @@
       "format": "flutter",
       "profileId": "standalone.production",
       "runtimeTarget": "flutter-android",
-      "sha256": "66429ea2bdfb9d03bf91150d9220672894b06723142ce2b287351967b5ecb256",
+      "sha256": "96eee20f56eae77587efb50856ab50ebc23969615a66b2b98c59dfca1937d57b",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -77,7 +77,7 @@
       "format": "flutter",
       "profileId": "standalone.staging",
       "runtimeTarget": "flutter-android",
-      "sha256": "5efe5b7ed65449661024526788a7d1d7bcd82b3465b8d497d6b009a748261966",
+      "sha256": "4723e7211494f60f1c8115990dab2ef860520e2910e2a7bbdbe4fa1186813341",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -85,7 +85,7 @@
       "format": "flutter",
       "profileId": "standalone.test",
       "runtimeTarget": "flutter-android",
-      "sha256": "88b66caca72381f85556ea7bcd08adc74f73269434ede0c395f12338498fc05b",
+      "sha256": "d3ce54ddb6069fb8c9a83ca1deedc4fd57472c1ec1ae91535f7bf33ac864dfb0",
       "surfaceId": "sdkwork-mail-flutter-mobile"
     },
     {
@@ -93,7 +93,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "d6a31b7ee097295aa9e0424fa374bcc95f28b03281eb74c8b294380da8b0a797",
+      "sha256": "c745bba5009f24a7e73bd19c62157747cca116f7bdb76ac252926dc9917f7305",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -101,7 +101,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "1ecea8e57b9ddc54f6fb8115c9fdee61d5be15f807531f5d998100ad16811051",
+      "sha256": "32c7227775863336b18ab3b0d95d6f15e664e13ac5fcf7520f4b2d8e2d32933e",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -109,7 +109,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "d5c4bf8053fef5792d3686103ad033cb3d0d5f33ee782889c0f0c6c72b89c8b2",
+      "sha256": "a3c043cde226f66328e88cf78b60c98781681d0a7b083997dd6484500449a987",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -117,7 +117,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "bf3d7d50607396d219dc4547e13961bc7fa0837d3635874aa8a8988126662eb4",
+      "sha256": "b1f0ed842d86be33fb988e9006f750bcf6b5c01fac561444c9d092f14738998b",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -125,7 +125,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "ebd9b8041a49354bf6be4d07f045bf57e7ab2053062f4c7208814ec9b6b169fc",
+      "sha256": "ca7953c15067823d611d9b7252b04830f2d2a4ca102633ecde62baee273e90f3",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -133,7 +133,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "e742ff48d8c2c9c7e3f54591a85b8c7bf0d57dd446781faa0a822522c24b91b6",
+      "sha256": "cdf80559c6eb4fc9a175b02a60d56e2be024364d352fdafd3364430cfb232994",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -141,7 +141,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "250f83d855741ae45daa223efa8b97ab1fb41a6bf707f3cdfac686ed8ea85a51",
+      "sha256": "0f448188ac12a1940d715c410f202e9188d7b1e287145684c6574773bf20a64d",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -149,7 +149,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "caabeacf462553c651e7f5446d7445570d1ed57b0eb4948b867a32811c5380d8",
+      "sha256": "c9de682b7b409aafcbb437da2b7ff334f9bdbbe64f73688d3020e6fce700516e",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -157,7 +157,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "e33a6ebe05cda2f913722f3c35cadc6caec16b552b7fcc0613248356385aa28f",
+      "sha256": "de085048bde3b418e7ad20f8c50dd1cbe7839dbb762cbfa5b8eef0fef7b9950b",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -165,7 +165,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "a1a40816346339cfcdcabf2c972f32fe9bab7242fbfef46737d7d16012d717eb",
+      "sha256": "213025494e6b05d7edecb2121f2bbda304129999c161043314a97b88c50077c4",
       "surfaceId": "sdkwork-mail-h5"
     },
     {
@@ -173,7 +173,7 @@
       "format": "mini-program",
       "profileId": "cloud.demo",
       "runtimeTarget": "mini-program",
-      "sha256": "318896ad651bd1e6e0b3f61595262fd22916b6139f3f3ce77b65fe22cc3e8e27",
+      "sha256": "04e508d8f95c0c4ad7e408845a9127e16e89f3417ab364e675f25790b42c8c51",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -181,7 +181,7 @@
       "format": "mini-program",
       "profileId": "cloud.development",
       "runtimeTarget": "mini-program",
-      "sha256": "a4d2a9877cf3a4dc7825102684eaa03c25553800474950be00860dc45b0e4978",
+      "sha256": "65736f61abbe8f86b02655b762a00b93a294a74134c397865b6de50a2f7dcf47",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -189,7 +189,7 @@
       "format": "mini-program",
       "profileId": "cloud.production",
       "runtimeTarget": "mini-program",
-      "sha256": "274928b7a6146a0e1b874deccdf7963c270b10d00c0a4c1b5976371841c4785c",
+      "sha256": "979d5aae11f822c46888f6cd9c5409627c561a6e93b807fbeb452e3a06738ccb",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -197,7 +197,7 @@
       "format": "mini-program",
       "profileId": "cloud.staging",
       "runtimeTarget": "mini-program",
-      "sha256": "b950e49eded451cd9ef9e36a1cf33726a9afd7cfb9b7108b18d92338f2e54aff",
+      "sha256": "0356207a1ed03ae6cece68d8508297ae6c3649b0a48ea27f98862892282a8735",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -205,7 +205,7 @@
       "format": "mini-program",
       "profileId": "cloud.test",
       "runtimeTarget": "mini-program",
-      "sha256": "5169bec27adf664bd14ebea4e8dc6855ed73ce9721c134d3ed40a900afb1f864",
+      "sha256": "43cf1cdf15f8da33d28998341818f08c0d261699763d38a0169d6ea02df71273",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -213,7 +213,7 @@
       "format": "mini-program",
       "profileId": "standalone.demo",
       "runtimeTarget": "mini-program",
-      "sha256": "3a02a81430a8a54a98512d65017a41bc26a31d0fb9de6a1b26c20a0964eb5045",
+      "sha256": "452632c85ff8c49b71c9fc7c25cc223b4a1d3f2e89101e632e5a34fbd03654fa",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -221,7 +221,7 @@
       "format": "mini-program",
       "profileId": "standalone.development",
       "runtimeTarget": "mini-program",
-      "sha256": "2681f8560bd950a6266bbc3671a7bb26b0e376d8f324fe8642d466197e185396",
+      "sha256": "c732c7204c98fe1b9024d1de0447e2ec90b409b1368f7d2b152708998ca44750",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -229,7 +229,7 @@
       "format": "mini-program",
       "profileId": "standalone.production",
       "runtimeTarget": "mini-program",
-      "sha256": "73e612e9679a055d145b2f177ca7880846490608acbc1bbf0c2b43ff4b8b70bc",
+      "sha256": "c6a53b6c0f36c7f5e27f25fd7c2857e0d186d38c29ffd405e930aef7f46d449d",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -237,7 +237,7 @@
       "format": "mini-program",
       "profileId": "standalone.staging",
       "runtimeTarget": "mini-program",
-      "sha256": "bb40835b0773abdd4e478240fe57a911464dfcbda288d628a83384456c871181",
+      "sha256": "40065770827331c9efbce8b4e9ee828c6b07267ad9ce7ff9574fa36d4c9c9a4a",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -245,7 +245,7 @@
       "format": "mini-program",
       "profileId": "standalone.test",
       "runtimeTarget": "mini-program",
-      "sha256": "e9c8b4e4620595773fec7826569a5a198d7481ba202f64346e72cb0709d03db4",
+      "sha256": "f35616dbbe732d7a931fc5d666bd49bba4d36dcc8d56a1c6e19db2a3a163d2da",
       "surfaceId": "sdkwork-mail-mini-program"
     },
     {
@@ -253,7 +253,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "3b743e9cfee35477f171649c07591b0703fee8755c13c1810e83307e8739583b",
+      "sha256": "2d13e3626d5bae04f278ce220857a75a72f7f7ee913c7e94754da428e94192cf",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -261,7 +261,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "631c658e220754e43211efb301887b24d256882b1da1cef651e7ac1002ae32a0",
+      "sha256": "f06cddc4a1449adcce7f58d74715ca7e6c0f9a1015a410da6129b7d182955ff5",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -269,7 +269,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "d7072889d61644b8f552610d052804932fd111d80d450f50abb0a350774778c6",
+      "sha256": "bb8d12446b4ad4e7e7f9f743f30d4700f641bd9d7fe1cf917cbf2494383e42a4",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -277,7 +277,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "e99c47d2ba47cc12bb716361061f12ccf7195359c054ecd584a11814556afaee",
+      "sha256": "4340ea3266d77c267fedaf803f6324e752275d860e9581ed427aa0103190c89d",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -285,7 +285,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "be213738e91e0e1793f1d87ca6b4fcfe2da026d8922752ab32765e6342279c6a",
+      "sha256": "8d235458583475de75cd3dfb9041b9e81f1f24768e55336e028b964c8f03417e",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -293,7 +293,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "8a40bbb4971c38e5cff386350837919b4a4cbf752e81fa3acf56ab144c1d685e",
+      "sha256": "9d37466e4a43352dd4bd1df58d1473c641f4e976c3d07cb8837c8e44b98e3753",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -301,7 +301,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "e55fefe0bbfb700f5317ac9f1edd6f13239c646addc4105a1b023276d06e2bef",
+      "sha256": "54b076d5fb109ab1ac7ae1e11eae309a16b4beb99948bf551af56e3ddba6fe9e",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -309,7 +309,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "531f8a422612cbb97390bbe401a85b00a72703ec54229e3b89510b65fe709504",
+      "sha256": "7ae674585197206b519b67f359bd5ab473cb7eb225985da0281e279118aff824",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -317,7 +317,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "6febf935734f67c9c922060f5437e74385f0543703de986c76d9f253f99dfa7a",
+      "sha256": "229f87dd0c1abb97b822d98c55b04bd00e595a160f14d9b53a0ae31c995ca023",
       "surfaceId": "sdkwork-mail-pc"
     },
     {
@@ -325,7 +325,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "d48bcfd2e183fd667f9df1c1074d32b58ca538c86fbc9cc5752befcb3736298c",
+      "sha256": "433ad97001c3a2e7e35734a4112f36d189f806dc9f9ede34abad8d2b3e39373b",
       "surfaceId": "sdkwork-mail-pc"
     }
   ]

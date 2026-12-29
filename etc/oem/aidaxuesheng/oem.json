@@ -75,20 +75,20 @@
   },
   "surfaces": {
     "sdkwork-mail-h5": {
-      "deployApplicationId": "390908771464908800",
-      "deployApplicationUuid": "71b4e91d-44d0-4b32-94e6-a6aeb2919326"
+      "deployApplicationId": "396342261786349568",
+      "deployApplicationUuid": "1f7c6c86-a2c3-4c33-9333-37ccecc9ea28"
     },
     "sdkwork-mail-pc": {
-      "deployApplicationId": "390908773130047488",
-      "deployApplicationUuid": "0a5ac9ba-d77f-44c6-9348-6e91bec11d99"
+      "deployApplicationId": "396342967461220352",
+      "deployApplicationUuid": "a8f34eae-ac4a-4f14-b5d5-f4552189b1c0"
     },
     "sdkwork-mail-flutter-mobile": {
-      "deployApplicationId": "390908769720078336",
-      "deployApplicationUuid": "272a5f65-63b9-4fcf-b8f9-ee26081854cc"
+      "deployApplicationId": "396341749884129280",
+      "deployApplicationUuid": "cac38786-57bb-4878-90ba-d9902d2bb441"
     },
     "sdkwork-mail-mini-program": {
-      "deployApplicationId": "390908771431354368",
-      "deployApplicationUuid": "29863010-c3a7-4031-81de-421f563dccb5"
+      "deployApplicationId": "396342545229025280",
+      "deployApplicationUuid": "dcebd82f-6a5d-420a-aaaf-ae4154879067"
     }
   },
   "tokens": {
@@ -98,7 +98,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390908769762021377",
-    "deployApplicationUuid": "e9840cd3-b02b-4efe-be34-12d5fdb97844"
+    "deployApplicationId": "396341749699579904",
+    "deployApplicationUuid": "d0b608c0-92d3-46bf-a0e6-6ef15dccaa48"
   }
 }
