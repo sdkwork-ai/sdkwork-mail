@@ -100,3 +100,66 @@ Optional runtime smoke steps:
 
 Mail SDK package exports must stay mail-transport focused. If a consumer needs business workflow,
 it must integrate the owning IM SDK facade and pass only transport credentials into this SDK.
+
+<!-- sdkwork:sdk-docs:start -->
+<!-- sdkwork-docs:hash=0492bcf3737f365a3a3d011df27bc032c804784daa102b61ad0598be7576ca54 template=1 -->
+## SDK Capability Reference (Generated)
+
+> Generated from `sdk-manifest.json`, `specs/component.spec.json`, and the family OpenAPI contract by `sdkwork-specs/tools/sync-sdk-docs.mjs`. Do not edit this block by hand; run the sync command after regenerating the SDK.
+
+### Contract
+
+| Fact | Value |
+| --- | --- |
+| Title | Mail Provider Standard SDK |
+| SDK family | `sdkwork-mail-sdk` |
+| SDK owner | `sdkwork-mail` |
+| API authority | `sdkwork-mail-api` |
+| Surface | `open-api` |
+| API prefix | `-` |
+| Protocol | `http-openapi` |
+| Auth | not declared in OpenAPI contract (see generated package README) |
+| Primary client | `see generated README` |
+| License | `AGPL-3.0-or-later` |
+
+### Resource Operations
+
+No HTTP operations are declared in this family's OpenAPI contract (RPC or manual-provider SDK). See the generated language READMEs and dependency SDKs for the callable surface.
+
+### Language Packages
+
+| Language | Package | Install | Workspace | Status |
+| --- | --- | --- | --- | --- |
+| TypeScript | `@sdkwork/mail-sdk` | `npm install @sdkwork/mail-sdk` | `sdkwork-mail-sdk-typescript` | materialized |
+| Python | `sdkwork-mail-sdk` | `pip install sdkwork-mail-sdk` | `sdkwork-mail-sdk-python` | materialized |
+| Go | `github.com/sdkwork/Mail-sdk` | `go get github.com/sdkwork/Mail-sdk` | `sdkwork-mail-sdk-go` | materialized |
+| Java | `com.sdkwork:Mail-sdk` | `mvn dependency:get -Dartifact=com.sdkwork:Mail-sdk:LATEST` | `sdkwork-mail-sdk-java` | materialized |
+| Kotlin | `com.sdkwork:Mail-sdk` | `implementation("com.sdkwork:Mail-sdk:LATEST")` | `sdkwork-mail-sdk-kotlin` | materialized |
+| Rust | `mail_sdk` | `cargo add mail_sdk` | `sdkwork-mail-sdk-rust` | materialized |
+| C# | `Sdkwork.Mail.Sdk` | `dotnet add package Sdkwork.Mail.Sdk` | `sdkwork-mail-sdk-csharp` | materialized |
+| Swift | `MailSdk` | `# Add package dependency: MailSdk` | `sdkwork-mail-sdk-swift` | materialized |
+| Flutter | `mail_sdk` | `flutter pub add mail_sdk` | `sdkwork-mail-sdk-flutter` | materialized |
+
+### Dependency SDKs
+
+No dependency SDKs declared (`sdkDependencies: []`).
+
+### Agent And Machine Entrypoints
+
+- [AGENTS.md](AGENTS.md) — agent integration guide
+- [sdk-capabilities.json](sdk-capabilities.json) — machine-readable capability index
+- [mail-sdk-integration/SKILL.md](skills/mail-sdk-integration/SKILL.md) — integration skill (declared in [skills/README.md](skills/README.md))
+
+### Regenerate And Verify
+
+Run from the repository root:
+
+```bash
+node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .
+node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .
+```
+
+### License
+
+`AGPL-3.0-or-later` — see repository [LICENSE](../../LICENSE).
+<!-- sdkwork:sdk-docs:end -->

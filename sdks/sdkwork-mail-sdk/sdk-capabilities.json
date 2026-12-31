@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:0492bcf3737f365a3a3d011df27bc032c804784daa102b61ad0598be7576ca54",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-mail-sdk",
+  "sdkName": "sdkwork-mail-sdk",
+  "title": "Mail Provider Standard SDK",
+  "sdkOwner": "sdkwork-mail",
+  "apiAuthority": "sdkwork-mail-api",
+  "apiPrefix": null,
+  "surface": "open-api",
+  "protocol": "http-openapi",
+  "authModes": [],
+  "primaryClient": null,
+  "packageName": "@sdkwork/mail-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/mail-sdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-typescript",
+      "generatedOutput": "sdkwork-mail-sdk-typescript/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "npm install @sdkwork/mail-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-mail-sdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-python",
+      "generatedOutput": "sdkwork-mail-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-mail-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/Mail-sdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-go",
+      "generatedOutput": "sdkwork-mail-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/Mail-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:Mail-sdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-java",
+      "generatedOutput": "sdkwork-mail-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:Mail-sdk:LATEST",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "kotlin",
+      "packageName": "com.sdkwork:Mail-sdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-kotlin",
+      "generatedOutput": "sdkwork-mail-sdk-kotlin/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "implementation(\"com.sdkwork:Mail-sdk:LATEST\")",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "rust",
+      "packageName": "mail_sdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-rust",
+      "generatedOutput": "sdkwork-mail-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add mail_sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "csharp",
+      "packageName": "Sdkwork.Mail.Sdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-csharp",
+      "generatedOutput": "sdkwork-mail-sdk-csharp/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "dotnet add package Sdkwork.Mail.Sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "swift",
+      "packageName": "MailSdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-swift",
+      "generatedOutput": "sdkwork-mail-sdk-swift/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "# Add package dependency: MailSdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "flutter",
+      "packageName": "mail_sdk",
+      "transportPackageName": "sdkwork-mail-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-sdk-flutter",
+      "generatedOutput": "sdkwork-mail-sdk-flutter/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "flutter pub add mail_sdk",
+      "status": "materialized",
+      "version": null
+    }
+  ],
+  "resources": [],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/mail-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": []
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "pnpm run test:contract:migration"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

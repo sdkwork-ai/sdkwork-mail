@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:f1c9663db4155e15dc80f220b2db71d147011eb5398a4faf63164850ab8fbfd3",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-mail-backend-sdk",
+  "sdkName": "sdkwork-mail-backend-sdk",
+  "title": "SDKWork Mail Backend SDK",
+  "sdkOwner": "sdkwork-mail",
+  "apiAuthority": "sdkwork-mail-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "anonymous",
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/mail-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/mail-backend-sdk",
+      "transportPackageName": "sdkwork-mail-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-mail-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-mail-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/mail-backend-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-mail-backend-sdk",
+      "transportPackageName": "sdkwork-mail-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-backend-sdk-python",
+      "generatedOutput": "sdkwork-mail-backend-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-mail-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-mail-backend-sdk",
+      "transportPackageName": "sdkwork-mail-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-backend-sdk-go",
+      "generatedOutput": "sdkwork-mail-backend-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-mail-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-mail-backend-sdk",
+      "transportPackageName": "sdkwork-mail-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-backend-sdk-java",
+      "generatedOutput": "sdkwork-mail-backend-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-mail-backend-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-mail-backend-sdk",
+      "transportPackageName": "sdkwork-mail-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-mail-backend-sdk-rust",
+      "generatedOutput": "sdkwork-mail-backend-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-mail-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "mailMarketingConsents.mail.marketingConsents",
+      "tag": "mailMarketingConsents",
+      "operations": [
+        {
+          "operationId": "mail.marketingConsents.list",
+          "callPath": "mailMarketingConsents.mail.marketingConsents.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/mail/marketing_consents",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.marketingConsents.create",
+          "callPath": "mailMarketingConsents.mail.marketingConsents.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/mail/marketing_consents",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.marketingConsents.revoke",
+          "callPath": "mailMarketingConsents.mail.marketingConsents.revoke",
+          "action": "revoke",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/mail/marketing_consents/{consentId}/revoke",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "mailProviderAccounts.mail.providerAccounts",
+      "tag": "mailProviderAccounts",
+      "operations": [
+        {
+          "operationId": "mail.providerAccounts.list",
+          "callPath": "mailProviderAccounts.mail.providerAccounts.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/mail/provider_accounts",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.providerAccounts.create",
+          "callPath": "mailProviderAccounts.mail.providerAccounts.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/mail/provider_accounts",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.providerAccounts.ping",
+          "callPath": "mailProviderAccounts.mail.providerAccounts.ping",
+          "action": "ping",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/mail/provider_accounts/{accountId}/ping",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.providerAccounts.sync",
+          "callPath": "mailProviderAccounts.mail.providerAccounts.sync",
+          "action": "sync",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/mail/provider_accounts/{accountId}/sync",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "mailProviderWebhooks.mail.providerWebhooks.events",
+      "tag": "mailProviderWebhooks",
+      "operations": [
+        {
+          "operationId": "mail.providerWebhooks.events.create",
+          "callPath": "mailProviderWebhooks.mail.providerWebhooks.events.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/mail/provider_webhooks/{provider}/events",
+          "auth": "anonymous",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "mailTemplates.mail.templates",
+      "tag": "mailTemplates",
+      "operations": [
+        {
+          "operationId": "mail.templates.list",
+          "callPath": "mailTemplates.mail.templates.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/mail/templates",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.templates.create",
+          "callPath": "mailTemplates.mail.templates.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/mail/templates",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.templates.retrieve",
+          "callPath": "mailTemplates.mail.templates.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/mail/templates/{templateId}",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.templates.update",
+          "callPath": "mailTemplates.mail.templates.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/mail/templates/{templateId}",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "mail.templates.delete",
+          "callPath": "mailTemplates.mail.templates.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/backend/v3/api/mail/templates/{templateId}",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "mailTransactionalDeliveries.mail.transactionalDeliveries",
+      "tag": "mailTransactionalDeliveries",
+      "operations": [
+        {
+          "operationId": "mail.transactionalDeliveries.list",
+          "callPath": "mailTransactionalDeliveries.mail.transactionalDeliveries.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/mail/transactional_deliveries",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-mail-sdk",
+      "role": "provider-runtime-sdk",
+      "required": true,
+      "apiAuthority": null,
+      "apiPrefix": null,
+      "packageByLanguage": {
+        "typescript": "@sdkwork/mail-sdk",
+        "rust": "sdkwork-mail-sdk",
+        "java": "com.sdkwork:sdkwork-mail-sdk",
+        "python": "sdkwork-mail-sdk",
+        "go": "github.com/sdkwork/sdkwork-mail-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-drive-backend-sdk",
+      "role": "drive-media-resource-backend-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-drive.backend",
+      "apiPrefix": "/backend/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/drive-backend-sdk",
+        "rust": "sdkwork-drive-backend-sdk",
+        "java": "com.sdkwork:sdkwork-drive-backend-sdk",
+        "python": "sdkwork-drive-backend-sdk",
+        "go": "github.com/sdkwork/sdkwork-drive-backend-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/mail-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-mail-backend-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": "node sdks/sdkwork-mail-backend-sdk/bin/generate-sdk.mjs",
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node tools/mail_sdk_generate.mjs --check --family sdkwork-mail-backend-sdk"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
