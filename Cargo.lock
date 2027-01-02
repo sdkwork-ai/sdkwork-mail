@@ -121,6 +121,45 @@ dependencies = [
 ]
 
 [[package]]
+name = "asn1-rs"
+version = "0.7.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b7f43a50ac4fdca5df8e885c21b835997f0a1cdee65494a6847694a98652d9d8"
+dependencies = [
+ "asn1-rs-derive",
+ "asn1-rs-impl",
+ "displaydoc",
+ "nom 7.1.3",
+ "num-traits",
+ "rusticata-macros",
+ "thiserror 2.0.18",
+ "time",
+]
+
+[[package]]
+name = "asn1-rs-derive"
+version = "0.6.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3109e49b1e4909e9db6515a30c633684d68cdeaa252f215214cb4fa1a5bfee2c"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn",
+ "synstructure",
+]
+
+[[package]]
+name = "asn1-rs-impl"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7b18050c2cd6fe86c3a76584ef5e0baf286d038cda203eb6223df2cc413565f7"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn",
+]
+
+[[package]]
 name = "async-channel"
 version = "1.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -679,6 +718,20 @@ dependencies = [
  "const-oid 0.9.6",
  "pem-rfc7468",
  "zeroize",
+]
+
+[[package]]
+name = "der-parser"
+version = "10.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "07da5016415d5a3c4dd39b11ed26f915f52fc4e0dc197d87908bc916e51bc1a6"
+dependencies = [
+ "asn1-rs",
+ "displaydoc",
+ "nom 7.1.3",
+ "num-bigint",
+ "num-traits",
+ "rusticata-macros",
 ]
 
 [[package]]
@@ -1781,6 +1834,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "oid-registry"
+version = "0.8.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "12f40cff3dde1b6087cc5d5f5d4d65712f34016a03ed60e9c08dcc392736b5b7"
+dependencies = [
+ "asn1-rs",
+]
+
+[[package]]
 name = "once_cell"
 version = "1.21.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2350,6 +2412,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "rusticata-macros"
+version = "4.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "faf0c4a6ece9950b9abdb62b1cfcf2a68b3b67a10ba445b3bb85be2a293d0632"
+dependencies = [
+ "nom 7.1.3",
+]
+
+[[package]]
 name = "rustls"
 version = "0.23.40"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2709,11 +2780,7 @@ dependencies = [
 name = "sdkwork-drive-storage-contract"
 version = "0.1.0"
 dependencies = [
- "anyhow",
- "async-trait",
- "sdkwork-drive-config",
- "serde",
- "tokio",
+ "sdkwork-open-storage-contract",
 ]
 
 [[package]]
@@ -2753,6 +2820,7 @@ dependencies = [
  "rand_core 0.6.4",
  "rsa",
  "sdkwork-database-id",
+ "sdkwork-database-lifecycle",
  "sdkwork-iam-context-service",
  "sdkwork-iam-module-registry",
  "sdkwork-utils-rust",
@@ -2850,7 +2918,6 @@ dependencies = [
 name = "sdkwork-mail-adapter-smtp"
 version = "0.1.0"
 dependencies = [
- "lettre",
  "sdkwork-communication-mail-service",
  "sdkwork-open-messaging",
  "sdkwork-open-smtp",
@@ -2930,11 +2997,14 @@ dependencies = [
  "sdkwork-open-azure",
  "sdkwork-open-cloud",
  "sdkwork-open-core",
+ "sdkwork-open-github",
  "sdkwork-open-google",
+ "sdkwork-open-huawei",
  "sdkwork-open-livekit",
  "sdkwork-open-mailgun",
  "sdkwork-open-messaging",
  "sdkwork-open-meta",
+ "sdkwork-open-model",
  "sdkwork-open-payment",
  "sdkwork-open-paypal",
  "sdkwork-open-postmark",
@@ -3070,12 +3140,25 @@ version = "0.4.0"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
+ "hex",
+ "hmac 0.12.1",
  "rand 0.8.6",
  "reqwest 0.13.5",
  "serde",
  "serde_json",
  "sha2 0.10.9",
  "thiserror 2.0.18",
+ "url",
+]
+
+[[package]]
+name = "sdkwork-open-github"
+version = "0.4.0"
+dependencies = [
+ "percent-encoding",
+ "sdkwork-open-core",
+ "serde",
+ "serde_json",
  "url",
 ]
 
@@ -3092,6 +3175,15 @@ dependencies = [
  "sha2 0.10.9",
  "tokio",
  "url",
+]
+
+[[package]]
+name = "sdkwork-open-huawei"
+version = "0.4.0"
+dependencies = [
+ "percent-encoding",
+ "sdkwork-open-core",
+ "serde_json",
 ]
 
 [[package]]
@@ -3141,6 +3233,10 @@ dependencies = [
  "sha2 0.10.9",
  "url",
 ]
+
+[[package]]
+name = "sdkwork-open-model"
+version = "0.4.0"
 
 [[package]]
 name = "sdkwork-open-payment"
@@ -3226,6 +3322,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "sdkwork-open-storage-contract"
+version = "0.4.0"
+dependencies = [
+ "async-trait",
+ "serde",
+ "tokio",
+]
+
+[[package]]
 name = "sdkwork-open-stripe"
 version = "0.4.0"
 dependencies = [
@@ -3265,11 +3370,15 @@ version = "0.4.0"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
+ "chrono",
+ "hex",
  "hmac 0.12.1",
  "sdkwork-open-core",
  "sdkwork-open-rtc",
+ "serde",
  "serde_json",
  "sha2 0.10.9",
+ "url",
 ]
 
 [[package]]
@@ -3529,6 +3638,7 @@ dependencies = [
  "sha2 0.10.9",
  "thiserror 2.0.18",
  "url",
+ "x509-parser",
 ]
 
 [[package]]
@@ -4963,6 +5073,23 @@ name = "writeable"
 version = "0.6.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1ffae5123b2d3fc086436f8834ae3ab053a283cfac8fe0a0b8eaae044768a4c4"
+
+[[package]]
+name = "x509-parser"
+version = "0.17.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4569f339c0c402346d4a75a9e39cf8dad310e287eef1ff56d4c68e5067f53460"
+dependencies = [
+ "asn1-rs",
+ "data-encoding",
+ "der-parser",
+ "lazy_static",
+ "nom 7.1.3",
+ "oid-registry",
+ "rusticata-macros",
+ "thiserror 2.0.18",
+ "time",
+]
 
 [[package]]
 name = "yoke"
