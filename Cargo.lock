@@ -2905,13 +2905,9 @@ dependencies = [
 name = "sdkwork-mail-adapter-imap"
 version = "0.1.0"
 dependencies = [
- "async-imap",
- "futures-util",
  "sdkwork-communication-mail-service",
+ "sdkwork-open-imap",
  "sdkwork-utils-rust",
- "tokio",
- "tokio-rustls",
- "webpki-roots 0.26.11",
 ]
 
 [[package]]
@@ -3184,6 +3180,18 @@ dependencies = [
  "percent-encoding",
  "sdkwork-open-core",
  "serde_json",
+]
+
+[[package]]
+name = "sdkwork-open-imap"
+version = "0.4.0"
+dependencies = [
+ "async-imap",
+ "futures-util",
+ "thiserror 2.0.18",
+ "tokio",
+ "tokio-rustls",
+ "webpki-roots 0.26.11",
 ]
 
 [[package]]
